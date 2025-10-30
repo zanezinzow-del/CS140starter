@@ -4,8 +4,8 @@
 - CS140
 
 ### Author : Z Zinzow
-'''
+```
     for i in range (3)
         print('Hello My Good Sir")
-'''
+```
 
